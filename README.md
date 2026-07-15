@@ -75,7 +75,6 @@ KnowledgePilot/
 └── docker-compose.yml      # 容器编排
 ```
 
-详细的架构说明见 [ARCHITECTURE.md](./ARCHITECTURE.md)。
 
 ## 致谢
 
@@ -86,5 +85,4 @@ KnowledgePilot/
 - [DeerFlow](https://github.com/bytedance/deer-flow) — 参考其 Sandbox 智能体架构实现
 - [RAGflow](https://github.com/infiniflow/ragflow) — 参考其文档分块策略
 - [LangGraph](https://github.com/langchain-ai/langgraph) — 多智能体编排框架，本项目核心架构基础
-- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) — 参考模型配置与个人文件区域设计
 
