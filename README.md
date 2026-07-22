@@ -4,11 +4,6 @@
 
 **融合 RAG 与知识图谱的智能体开发平台**
 
-让企业知识可被智能体检索、推理与交付
-
-[![License](https://img.shields.io/github/license/sunrise927/KnowledgePilot?logo=github)](./LICENSE)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=ffffff)](./docker-compose.yml)
-[![Issues](https://img.shields.io/github/issues/sunrise927/KnowledgePilot?color=F48D73)](https://github.com/sunrise927/KnowledgePilot/issues)
 
 </div>
 
